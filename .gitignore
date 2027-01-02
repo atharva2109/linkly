@@ -6,3 +6,6 @@ __pycache__/
 .terraform/
 *.tfstate*
 *.tfplan
+
+# Terraform variable values (personal details)
+*.tfvars
